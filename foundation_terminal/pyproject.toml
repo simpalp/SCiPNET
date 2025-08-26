@@ -1,0 +1,32 @@
+[project]
+name = "foundation-terminal"
+version = "0.1.0"
+description = "Foundation Terminal - a retro SCP-inspired text-based puzzle terminal"
+readme = "README.md"
+authors = [{ name = "You" }]
+requires-python = ">=3.10"
+dependencies = [
+  "PySide6>=6.6"
+]
+
+[project.scripts]
+foundation-terminal = "foundation_terminal.__main__:main"
+foundation-terminal-gui = "foundation_terminal.gui_app:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["foundation_terminal*"]
+
+auto-discovery = true
+
+[tool.setuptools.package-data]
+foundation_terminal = [
+  "data/*.json"
+]

@@ -1,0 +1,84 @@
+{
+  "default": {
+    "on_open": [
+      "Okay… let's see what this is.",
+      "Opening the file. Fingers crossed.",
+      "If this is another memo with ████ redactions, I'm going to scream (silently).",
+      "6 7 doot doot"
+    ],
+    "on_cat": [
+      "Reading…",
+      "Skimming for red flags and anomalies.",
+      "Looks normal. Which probably means it isn't."
+    ],
+    "on_puzzle": [
+      "Puzzle. Of course.",
+      "Ciphers again. They really love their Caesar salads.",
+      "Okay, brain, don't fail me now."
+    ]
+  },
+  "by_level": {
+    "1": {
+      "on_open": ["Level 1 finally. Try not to enjoy this."],
+      "on_cat": ["They redact so much it's a language of its own."],
+      "on_puzzle": ["Level 1 puzzles are just the tutorial. Allegedly."]
+    },
+    "2": {
+      "on_open": ["Level 2. Site-19 feels bigger when you're allowed to wander."],
+      "on_cat": ["Logs, memos, cross-links everywhere. This is a web."],
+      "on_puzzle": ["If JANUS shows up again, it's not a coincidence."]
+    }
+  },
+  "by_file": {
+    "incident_comms.log": {
+      "on_open": ["Acrostic? First letters… C A T… wait— CAT HIDE WATCH?"],
+      "on_cat": ["This keeps showing up everywhere. Someone planted this."],
+      "on_puzzle": ["If I can derive the phrase, maybe the gate will respond."]
+    },
+    "janus_memo.txt": {
+      "on_open": ["JANUS. Two-faced key. Classic Vigenère play."],
+      "on_cat": ["NATO and Foundation tags in the same breath. That'll ruffle some O5 feathers."],
+      "on_puzzle": ["Key's probably the name itself. Keep it uppercase."]
+    },
+    "SCP-049.txt": {
+      "preface": ["[ACCESSING FILE… CLEARANCE LEVEL 2 VERIFIED]"]
+    },
+    "SCP-096.txt": {
+      "preface": ["[WARNING: VISUAL-TRIGGER ENTITY]"],
+      "guard_confirm": true,
+      "guard_prompt": "Proceed? (Y/N)",
+      "after": [
+        "“…Don’t look at its face. Okay. Okay, don’t look at its face. Wait—what if opening this file IS looking at its face? What if they’re watching me through the webcam right now—oh god—”"
+      ]
+    },
+    "SCP-682.txt": {
+      "preface": ["[FILE LARGE – LOADING SECTIONS…]"],
+      "inserts": [
+        {"after": 1, "line": "“…a lizard? Big deal. …oh. Oh no. Nuclear warheads didn’t kill it?”"},
+        {"after": 2, "line": "“Omega Protocols? NATO? Since when are governments in on this?!”"}
+      ],
+      "after": ["(heartbeat) RUN."]
+    },
+    "SCP-939.txt": {
+      "inserts": [
+        {"after": 1, "line": "“…It says they sound like people crying for help. I’ve heard—no, I haven’t. That was just the wind last night. Just the wind.”"},
+        {"after": 2, "line": "Recovered Transmission: \n“Help me. It’s dark. They’re watching. CAT. HIDE. WATCH.”"},
+        {"after": 2, "line": "“…WHAT?! That’s the same phrase I saw in another file. What does it mean? Is it… talking to me?!”"}
+      ]
+    },
+    "SCP-1981.txt": {
+      "preface": ["[VIDEO FILE… WARNING: PLAYBACK IS ANOMALOUS]"],
+      "inserts": [
+        {"after": 1, "line": "“…A videotape? Ronald Reagan? I wasn’t even born then…”"},
+        {"after": 2, "line": "Transcript fragment: …JANUS ███ THE END ███ NEW DAWN ███ …"},
+        {"after": 2, "line": "“…New Dawn? Janus? Who are these people? Why does it feel like someone wrote this just for me?”"}
+      ]
+    },
+    "SCP-2000.txt": {
+      "preface": ["[UNAUTHORIZED ACCESS… ALERT]"],
+      "after": [
+        "“…Shit. Why did I open this one? ALERT—does someone know I’m here? Am I about to die for seeing this?!”"
+      ]
+    }
+  }
+}
